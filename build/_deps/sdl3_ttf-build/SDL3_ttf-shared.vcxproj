@@ -1,0 +1,451 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{5CE8F3FC-3820-3C1B-8C29-F61C54088064}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>SDL3_ttf-shared</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SDL3_ttf-shared.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">SDL3_ttf</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SDL3_ttf-shared.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">SDL3_ttf</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SDL3_ttf-shared.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">SDL3_ttf</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SDL3_ttf-shared.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">SDL3_ttf</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level2</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR="Debug";DLL_EXPORT</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR=\"Debug\";DLL_EXPORT</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\sdl3-build\Debug\SDL3.lib;external\harfbuzz\Debug\harfbuzz.lib;external\freetype\Debug\freetyped.lib;external\plutosvg\Debug\plutosvg.lib;external\harfbuzz\Debug\harfbuzz.lib;external\freetype\Debug\freetyped.lib;external\harfbuzz\Debug\harfbuzz.lib;external\freetype\Debug\freetyped.lib;external\plutovg\Debug\plutovg.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/Debug/SDL3_ttf.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/Debug/SDL3_ttf.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.2</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level2</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR="Release";DLL_EXPORT</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR=\"Release\";DLL_EXPORT</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\sdl3-build\Release\SDL3.lib;external\harfbuzz\Release\harfbuzz.lib;external\freetype\Release\freetype.lib;external\plutosvg\Release\plutosvg.lib;external\harfbuzz\Release\harfbuzz.lib;external\freetype\Release\freetype.lib;external\harfbuzz\Release\harfbuzz.lib;external\freetype\Release\freetype.lib;external\plutovg\Release\plutovg.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/Release/SDL3_ttf.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/Release/SDL3_ttf.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.2</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level2</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR="MinSizeRel";DLL_EXPORT</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR=\"MinSizeRel\";DLL_EXPORT</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\sdl3-build\MinSizeRel\SDL3.lib;external\harfbuzz\MinSizeRel\harfbuzz.lib;external\freetype\MinSizeRel\freetype.lib;external\plutosvg\MinSizeRel\plutosvg.lib;external\harfbuzz\MinSizeRel\harfbuzz.lib;external\freetype\MinSizeRel\freetype.lib;external\harfbuzz\MinSizeRel\harfbuzz.lib;external\freetype\MinSizeRel\freetype.lib;external\plutovg\MinSizeRel\plutovg.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/MinSizeRel/SDL3_ttf.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/MinSizeRel/SDL3_ttf.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.2</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level2</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR="RelWithDebInfo";DLL_EXPORT</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>true</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BUILD_SDL;SDL_BUILD_MAJOR_VERSION=3;SDL_BUILD_MINOR_VERSION=2;SDL_BUILD_MICRO_VERSION=0;TTF_USE_HARFBUZZ=1;TTF_USE_PLUTOSVG=1;PLUTOSVG_BUILD_STATIC;PLUTOSVG_HAS_FREETYPE;PLUTOVG_BUILD_STATIC;CMAKE_INTDIR=\"RelWithDebInfo\";DLL_EXPORT</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\include-revision;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-src\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\harfbuzz\src;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\freetype\include;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutosvg\source;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\external\plutovg\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\sdl3-build\RelWithDebInfo\SDL3.lib;external\harfbuzz\RelWithDebInfo\harfbuzz.lib;external\freetype\RelWithDebInfo\freetype.lib;external\plutosvg\RelWithDebInfo\plutosvg.lib;external\harfbuzz\RelWithDebInfo\harfbuzz.lib;external\freetype\RelWithDebInfo\freetype.lib;external\harfbuzz\RelWithDebInfo\harfbuzz.lib;external\freetype\RelWithDebInfo\freetype.lib;external\plutovg\RelWithDebInfo\plutovg.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/RelWithDebInfo/SDL3_ttf.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/RelWithDebInfo/SDL3_ttf.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.2</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lmore/Desktop/Engine -BC:/Users/lmore/Desktop/Engine/build --check-stamp-file C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeParseArguments.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\WriteBasicConfigVersionFile.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\4.5.0-rc2\CMakeCCompiler.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\cmake.verify_globs;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\GetGitRevisionDescription.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PkgConfigHelper.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PrivateSdlFunctions.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlcpu.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlmanpages.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlplatform.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lmore/Desktop/Engine -BC:/Users/lmore/Desktop/Engine/build --check-stamp-file C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeParseArguments.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\WriteBasicConfigVersionFile.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\4.5.0-rc2\CMakeCCompiler.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\cmake.verify_globs;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\GetGitRevisionDescription.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PkgConfigHelper.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PrivateSdlFunctions.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlcpu.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlmanpages.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlplatform.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lmore/Desktop/Engine -BC:/Users/lmore/Desktop/Engine/build --check-stamp-file C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeParseArguments.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\WriteBasicConfigVersionFile.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\4.5.0-rc2\CMakeCCompiler.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\cmake.verify_globs;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\GetGitRevisionDescription.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PkgConfigHelper.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PrivateSdlFunctions.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlcpu.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlmanpages.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlplatform.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lmore/Desktop/Engine -BC:/Users/lmore/Desktop/Engine/build --check-stamp-file C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeParseArguments.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\WriteBasicConfigVersionFile.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\4.5.0-rc2\CMakeCCompiler.cmake;C:\Users\lmore\Desktop\Engine\build\CMakeFiles\cmake.verify_globs;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\GetGitRevisionDescription.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PkgConfigHelper.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\PrivateSdlFunctions.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlcpu.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlmanpages.cmake;C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\cmake\sdlplatform.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\SDL_hashtable.c">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ClCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\SDL_hashtable_ttf.c">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ClCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\SDL_gpu_textengine.c">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ClCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\SDL_renderer_textengine.c">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ClCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\SDL_surface_textengine.c">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ClCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\SDL_ttf.c">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-src\src\version.rc">
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</ScanSourceForModuleDependencies>
+      <ScanSourceForModuleDependencies Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</ScanSourceForModuleDependencies>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\lmore\Desktop\Engine\build\ZERO_CHECK.vcxproj">
+      <Project>{D7E71CAD-9D9C-310D-A5A5-96BC1D72EAB3}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3-build\SDL3-shared.vcxproj">
+      <Project>{A4998003-6880-31BE-952F-EECDCDD7C37A}</Project>
+      <Name>SDL3-shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\harfbuzz\harfbuzz.vcxproj">
+      <Project>{A6BFB804-DD7A-3BA1-8684-C7810C5904F7}</Project>
+      <Name>harfbuzz</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\plutosvg\plutosvg.vcxproj">
+      <Project>{C7CF0C35-CB05-3085-9F47-E7A8DA08EF1D}</Project>
+      <Name>plutosvg</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-build\external\plutovg\plutovg.vcxproj">
+      <Project>{821CD78F-41AA-3163-BA9B-FF4DCCA750FA}</Project>
+      <Name>plutovg</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

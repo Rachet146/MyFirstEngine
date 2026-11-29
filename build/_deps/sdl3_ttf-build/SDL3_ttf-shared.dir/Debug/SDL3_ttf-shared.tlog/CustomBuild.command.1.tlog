@@ -1,0 +1,10 @@
+^C:\USERS\LMORE\DESKTOP\ENGINE\BUILD\_DEPS\SDL3_TTF-SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lmore/Desktop/Engine -BC:/Users/lmore/Desktop/Engine/build --check-stamp-file C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

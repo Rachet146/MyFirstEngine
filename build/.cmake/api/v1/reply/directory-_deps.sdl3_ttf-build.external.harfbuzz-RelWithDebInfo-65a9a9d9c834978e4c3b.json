@@ -1,0 +1,79 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"build/_deps/sdl3_ttf-src/external/harfbuzz/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 717,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include/harfbuzz",
+			"paths" : 
+			[
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-aat-layout.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-aat.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-blob.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-buffer.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-common.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-cplusplus.hh",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-deprecated.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-draw.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-face.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-font.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-map.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-color.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-deprecated.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-font.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-layout.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-math.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-meta.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-metrics.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-name.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-shape.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot-var.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ot.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-paint.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-set.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-shape-plan.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-shape.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-style.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-unicode.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-version.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-ft.h",
+				"build/_deps/sdl3_ttf-src/external/harfbuzz/src/hb-subset.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/sdl3_ttf-build/external/harfbuzz",
+		"source" : "build/_deps/sdl3_ttf-src/external/harfbuzz"
+	}
+}

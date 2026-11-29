@@ -1,0 +1,5 @@
+#add_game(01_hello 01_hello/main.cpp)
+#add_game(02_movebox 02_movebox/main.cpp)
+#add_game(03_scenes 03_scenes/main.cpp)
+#add_game(04_Pong 04_Pong/main.cpp)
+add_game(05_Asteroids 05_Asteroids/main.cpp)

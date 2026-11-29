@@ -1,0 +1,14 @@
+# Target labels
+ sdl3_ttf-populate
+# Source files and their labels
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/sdl3_ttf-populate
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/29de01dff65d61fd7ed1b99688daf6c4/sdl3_ttf-populate.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/22bf4405c37af92a6056033a95ceee38/sdl3_ttf-populate-complete.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-build.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-configure.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-download.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-install.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-mkdir.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-patch.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-test.rule
+C:/Users/lmore/Desktop/Engine/build/_deps/sdl3_ttf-subbuild/CMakeFiles/abed940894e12b7c519f956960da597a/sdl3_ttf-populate-update.rule

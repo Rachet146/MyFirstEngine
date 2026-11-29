@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\abed940894e12b7c519f956960da597a\sdl3_ttf-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\22bf4405c37af92a6056033a95ceee38\sdl3_ttf-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\29de01dff65d61fd7ed1b99688daf6c4\sdl3_ttf-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\lmore\Desktop\Engine\build\_deps\sdl3_ttf-subbuild\CMakeFiles\sdl3_ttf-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{897A1ACA-0E4C-39F4-9485-E81F50F3CD8E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

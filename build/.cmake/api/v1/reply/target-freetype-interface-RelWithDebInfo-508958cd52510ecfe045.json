@@ -1,0 +1,62 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"set_target_properties"
+		],
+		"files" : 
+		[
+			"build/_deps/sdl3_ttf-src/external/freetype/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 529,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 530,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "freetype-interface::@dd7d92cf046c6897cc99",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "freetype::@dd7d92cf046c6897cc99"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "freetype::@dd7d92cf046c6897cc99"
+		}
+	],
+	"name" : "freetype-interface",
+	"paths" : 
+	{
+		"build" : "_deps/sdl3_ttf-build/external/freetype",
+		"source" : "build/_deps/sdl3_ttf-src/external/freetype"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
