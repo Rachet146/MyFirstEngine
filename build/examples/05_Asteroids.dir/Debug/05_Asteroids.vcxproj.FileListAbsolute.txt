@@ -1,9 +1,0 @@
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\SDL3_ttf.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\SDL3.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\freetype.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\libz.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\bz2.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\libpng16.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\brotlidec.dll
-C:\Users\lmore\Desktop\Engine\build\examples\Debug\brotlicommon.dll
-C:\Users\lmore\Desktop\Engine\build\examples\05_Asteroids.dir\Debug\05_Aster.E060390B.Up2Date
