@@ -12,8 +12,8 @@ Un mini framework 2D en C++20 sobre SDL3, pensado para hacer juegos arcade sin p
 ## Compilar
 
 ```
-git clone https://github.com/TU_USUARIO/mini_engine.git
-cd mini_engine
+git clone https://github.com/Rachet146/MyFirstEngine.git
+cd Engine
 cmake -B build
 cmake --build build --config Release
 ```
