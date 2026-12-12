@@ -16,10 +16,6 @@
 #include "Window.h"
 #include "Input.h"
 #include "Collision.h"
-#include "Scene.h"
-#include "SceneManager.h"
-#include "Game.h"
-#include "GameScene.h"
 
 
 
